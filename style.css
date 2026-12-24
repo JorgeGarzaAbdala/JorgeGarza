@@ -1,10 +1,13 @@
 body{
 
     font-family: "roboto condensed";
-    background-color: #FFF1D3;
+    background-color: beige;
 }
 h1{
-    color:#FFC81E;
+    color:black;
+}
+h2{
+    color:black;
 }
 .about-me{
     background-color: #73A5CA;
